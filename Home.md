@@ -7,6 +7,8 @@ the Westerville Area Resource Ministry. The main project is in Django
 
 To contribute to this project, please see [Developer Documentation](dev_doc)
 
+For questions and conerns, please see [Questions and Concerns](Questions_and_Concerns)
+
 For overall project changes and directions please see 
 [Project Directions](Project_Direction)
 
