@@ -5,6 +5,9 @@ This wiki contains the meta-information about the new inventory system for
 the Westerville Area Resource Ministry. The main project is in Django 
 (Python), with Sphinx being used for the documentation. 
 
-[Developer Documentation](dev_doc)
+To contribute to this project, please see [Developer Documentation](dev_doc)
 
-more text
+For overall project changes and directions please see 
+[Project Directions](Project_Direction)
+
+[link to original README text](Original_README.md)
