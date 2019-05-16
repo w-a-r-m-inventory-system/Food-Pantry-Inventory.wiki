@@ -1,7 +1,7 @@
 # Developer Documentation
 
 You are welcome to contribute to this project.  There is a lot documentation 
-in this project already and we expect to include a lot more as th project 
+in this project already and we expect to include a lot more as the project 
 grows and matures.
 
 ## Getting Started
