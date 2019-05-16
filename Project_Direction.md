@@ -15,7 +15,8 @@ here for comment by other contributors to this project.
                 PyCon 2019.
 
 -    A.  In a discussion at our meeting May 14, it was decided not to use 
-         black for this project.
+         black for this project.  Black will be remove from the requirements.txt
+         file in a subsequent update.
 
 
 [Return to Home](home)
