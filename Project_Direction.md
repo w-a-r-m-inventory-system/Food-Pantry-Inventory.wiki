@@ -14,5 +14,8 @@ here for comment by other contributors to this project.
             -   Travis found  this out by talking to the Black developoer at
                 PyCon 2019.
 
+-    A.  In a discussion at our meeting May 14, it was decided not to use 
+         black for this project.
+
 
 [Return to Home](home)
