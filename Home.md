@@ -13,3 +13,5 @@ For overall project changes and directions please see
 [Project Directions](Project_Direction)
 
 [link to original README text](Original_README.md)
+
+Here is our discord server: https://discord.gg/ryUEpnd
