@@ -14,4 +14,6 @@ For overall project changes and directions please see
 
 [link to original README text](Original_README.md)
 
-Here is our discord server: https://discord.gg/ryUEpnd
+Here is our main discord server: https://discord.gg/ryUEpnd
+testing: https://discord.gg/zuaDM9X
+
