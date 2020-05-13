@@ -21,3 +21,5 @@ Here is our main discord server: https://discord.gg/ryUEpnd
 Commentary extracted from the various discord channels are available 
 [here](discord)
 
+Discussion sessions are available [here](DiscussionIndex.md)
+
