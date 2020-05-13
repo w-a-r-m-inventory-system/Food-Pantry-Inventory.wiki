@@ -181,8 +181,9 @@ just wondering where our custom permissions were stored.
 
 ##### John
 
-..
-    permission = Permission.objects.get(content_type__app_label='fpiweb', content_type__model='pallet', codename='move_pallet')
+```
+permission = Permission.objects.get(content_type__app_label='fpiweb', content_type__model='pallet', codename='move_pallet')
+```
 
 that's how you retrieve a permission from that database (note that the
 model name is in lowercase)
@@ -194,7 +195,7 @@ thing or is there some part of this you would like me to do?
 
 ##### John
 
-To grant permission to group group.permissions.add(permission)
+To grant permission to group ```group.permissions.add(permission)```
 Thinking about that.
 
 ##### Travis
@@ -259,7 +260,7 @@ inactive.  Apparently that is what your work does?
 
 Deactivating the user makes sense.  I don't imagine staff and admin users
 will change much.  If having a bunch of volunteer users in the system
-becomes a nuissance, we can consider deleting them.
+becomes a nuisance, we can consider deleting them.
 
 ##### Travis
 
@@ -269,7 +270,7 @@ Sorry, let's make the first "Administrator"
 ##### John
 
 I'd hold off on creating an Admin group for now.  It's close to just being
-a django superuser.
+a Django superuser.
 You probably will need to add logic to your view that only admin users can
 create admin users.
 
@@ -284,7 +285,6 @@ Yes, that was added as a comment to #175
 
 ##### John
 
-..
     👍
 
 I think that covers all the bases as far as 175 is concerned.
