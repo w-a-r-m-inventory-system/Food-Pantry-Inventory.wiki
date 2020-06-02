@@ -23,5 +23,5 @@ Commentary extracted from the various discord channels are available
 
 Discussion sessions are available [here](DiscussionIndex)
 
-Here is the progress of [getting the app and its components in containers](Docker and AWS)
+Here is the progress of getting [the app and its components in containers](Docker-and-AWS)
 
