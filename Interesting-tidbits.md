@@ -41,5 +41,6 @@ for user in users:
     print(user.username, end = " ")
 # result: Alice Ted
 ```
+The variable "users" contains a queryset of records from auth_user listing the users who are members of the "Staaff" group (as shown in the comment).
 
 
