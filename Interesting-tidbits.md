@@ -1,7 +1,8 @@
+Interesting Tidbits
+===================
 
-###Interesting Tidbits
-
-####Navigating Many-to-Many Relationships
+Navigating Many-to-Many Relationships
+-------------------------------------
 
 Django has built into the authorization system sufficient flexibility for most applications.  This flexibility comes at a cost - some many-to-many relationships that are typically not easy to navigate.  Common questions that an application may want to know is: to which groups does a given user belong, which users are members of a given group, etc.
 
@@ -13,9 +14,9 @@ Suppose we have defined four users in our project: Alice, Carol, Ted and Bob and
 | __Username__ | __Admin__ | __Staff__ | __Volunteer__ | __Visitor__ |
 |:--- |:---:|:---:|:---:|:---:|
 | __Alice__ | Yes | Yes | Yes | Yes |
-| __Ted__ |  | Yes | Yes | Yes |
-| __Carol__ |  | Yes | Yes |   
-| __Bob__ |  |  | Yes |
+| __Ted__ | | Yes | Yes | Yes |
+| __Carol__ | | Yes | Yes |   
+| __Bob__ | | | | Yes |
 
 
 Using the "permission_required" declaration in our view classes (or the equivalent for view functions) we have defined which groups are permitted to access which views.
