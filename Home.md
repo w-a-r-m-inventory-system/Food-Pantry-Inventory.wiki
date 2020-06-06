@@ -25,3 +25,5 @@ Discussion sessions are available [here](DiscussionIndex)
 
 Here is the progress of getting [the app and its components in containers](Docker-and-AWS)
 
+[Interesting tidbits ](Interesting-tidbits) learned while developing this project
+
