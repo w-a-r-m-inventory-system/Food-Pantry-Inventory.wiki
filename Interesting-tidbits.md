@@ -36,7 +36,7 @@ The variable "groups" contains a queryset of records from auth_group listing the
 Conversely, the following code will show us who are members of the group "Staff".
 ```    
 group = Group.objects.get(name='Staff')
-users = list(group.users.get_queryset())
+users = list(group.user_set.get_queryset())
 for user in users:
     print(user.username, end = " ")
 # result: Alice Ted
