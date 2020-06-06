@@ -15,7 +15,7 @@ Suppose we have defined four users in our project: Alice, Carol, Ted and Bob and
 |:--- |:---:|:---:|:---:|:---:|
 | __Alice__ | Yes | Yes | Yes | Yes |
 | __Ted__ | | Yes | Yes | Yes |
-| __Carol__ | | Yes | Yes |   
+| __Carol__ | | | Yes | Yes |   
 | __Bob__ | | | | Yes |
 
 
