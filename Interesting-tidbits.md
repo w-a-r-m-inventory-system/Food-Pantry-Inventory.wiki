@@ -27,7 +27,19 @@ So, our program can use this code to find out which groups Alice (for example) i
 ```    
 user = User.objects.get(first_name='Alice')
 groups = list(user.groups.get_queryset())
+for group in groups:
+    print(group.name, end = " ")
+# result: Admin Staff Visitor Volunteer
 ```
-The variable "groups" not contains a queryset of records from auth_group listing the groups to which Alice is a member.
+The variable "groups" contains a queryset of records from auth_group listing the groups to which Alice is a member (as shown in the comment).
+
+Conversely, the following code will show us who are members of the group "Staff".
+```    
+group = Group.objects.get(name='Staff')
+users = list(group.users.get_queryset())
+for user in users:
+    print(user.username, end = " ")
+# result: Alice Ted
+```
 
 
