@@ -49,7 +49,7 @@ Password Checking
 Article about how to do password checking in Django
 -   [Sane password checking](http://blog.birdhouse.org/2015/06/16/sane-password-strength-validation-for-django-with-zxcvbn/comment-page-1/)
 -   [How to write our own validators](https://stackoverflow.com/questions/5226329/enforcing-password-strength-requirements-with-django-contrib-auth-views-password)
--   [Django docs for this]9https://docs.djangoproject.com/en/3.0/topics/auth/default/)
+-   [Django docs for this](https://docs.djangoproject.com/en/3.0/topics/auth/default/)
 
 
 Libraries to research:
