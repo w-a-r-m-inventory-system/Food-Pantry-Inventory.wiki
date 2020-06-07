@@ -43,4 +43,16 @@ for user in users:
 ```
 The variable "users" contains a queryset of records from auth_user listing the users who are members of the "Staaff" group (as shown in the comment).
 
+Password Checking
+-----------------
+
+Article about how to do password checking in Django
+
+
+Libraries to research:
+
+    Libraries based on zxcvbn - a sophisticated password checker written by Dropbox.  
+    [Written in python](https://github.com/dwolfhub/zxcvbn-python)
+    [Backend and frontend validation](https://github.com/pawamoy/django-zxcvbn-password)
+    [Translator based](https://github.com/Pierre-Sassoulas/django-zxcvbn-password-validator)
 
