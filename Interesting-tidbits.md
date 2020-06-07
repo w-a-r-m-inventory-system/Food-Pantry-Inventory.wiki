@@ -56,9 +56,9 @@ Libraries to research:
 
 -   Libraries based on zxcvbn - a sophisticated password checker written by Dropbox. 
  
-    [Written in python](https://github.com/dwolfhub/zxcvbn-python)
-    [Backend and frontend validation](https://github.com/pawamoy/django-zxcvbn-password)
-    [Translator based](https://github.com/Pierre-Sassoulas/django-zxcvbn-password-validator)
+    -   [Written in python](https://github.com/dwolfhub/zxcvbn-python)
+    -   [Backend and frontend validation](https://github.com/pawamoy/django-zxcvbn-password)
+    -   [Translator based](https://github.com/Pierre-Sassoulas/django-zxcvbn-password-validator)
 
 -   Library to show password strength:
-    [Password strength addon](https://pypi.org/project/django-password-strength/)
+    -   [Password strength addon](https://pypi.org/project/django-password-strength/)
