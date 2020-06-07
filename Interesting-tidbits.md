@@ -47,7 +47,7 @@ Password Checking
 -----------------
 
 Article about how to do password checking in Django
-
+[Sane password checking](http://blog.birdhouse.org/2015/06/16/sane-password-strength-validation-for-django-with-zxcvbn/comment-page-1/)
 
 Libraries to research:
 
