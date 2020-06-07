@@ -48,12 +48,17 @@ Password Checking
 
 Article about how to do password checking in Django
 [Sane password checking](http://blog.birdhouse.org/2015/06/16/sane-password-strength-validation-for-django-with-zxcvbn/comment-page-1/)
+[How to write our own validators](https://stackoverflow.com/questions/5226329/enforcing-password-strength-requirements-with-django-contrib-auth-views-password)
+[Django docs for this]9https://docs.djangoproject.com/en/3.0/topics/auth/default/)
+
 
 Libraries to research:
 
-    Libraries based on zxcvbn - a sophisticated password checker written by Dropbox. 
+-   Libraries based on zxcvbn - a sophisticated password checker written by Dropbox. 
  
     [Written in python](https://github.com/dwolfhub/zxcvbn-python)
     [Backend and frontend validation](https://github.com/pawamoy/django-zxcvbn-password)
     [Translator based](https://github.com/Pierre-Sassoulas/django-zxcvbn-password-validator)
 
+-   Library to show password strength:
+    [Password strength addon](https://pypi.org/project/django-password-strength/)
