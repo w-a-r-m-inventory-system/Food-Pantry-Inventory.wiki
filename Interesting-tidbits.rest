@@ -64,3 +64,44 @@ Libraries to research:
 
 -   Better method to encrypt passwords in Django
     -   [Argon2](https://docs.djangoproject.com/en/3.0/topics/auth/passwords/)
+
+Managing Group Information in Django
+------------------------------------
+
+My solution
+^^^^^^^^^^^
+
+# get user
+```
+    my_user = get_user_model().objects.get(username='<username>')
+```
+
+
+# get groups that user has
+```
+    my_grps = my_user.groups.all()
+```
+
+# add a group to a user
+```
+    grp = Group.objects.get(name='<group name>')
+    my_user.groups.add(grp)
+```
+
+# remove a group from a user
+```
+    grp = Group.objects.get(name='<group name>')
+    my_user.groups.remove(grp)
+```
+
+# clear all groups from a user
+```
+    my_user.groups.clear()
+```
+
+# add multiple groups to a user
+```
+    grp1 = Group.objects.get(name='<group name>')
+    grp2 = Group.objects.get(name='<group name>')
+    my_user.groups.add(grp1, grp2)
+```
