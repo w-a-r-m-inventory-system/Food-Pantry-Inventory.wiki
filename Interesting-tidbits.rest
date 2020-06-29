@@ -182,10 +182,6 @@ example::
     'Mary'
     SampleEnumDict = {text: mbr for text, mbr in SampleEnum.__members__.items()}
     text_from_template = 'b'
-    member_from_template = SampleenumDict[text_from_template]
-    Traceback (most recent call last):
-      File "<input>", line 1, in <module>
-    NameError: name 'SampleenumDict' is not defined
     member_from_template = SampleEnumDict[text_from_template]
     member_from_template
     <SampleEnum.b: 'Mary'>
