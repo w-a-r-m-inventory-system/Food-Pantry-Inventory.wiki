@@ -71,37 +71,121 @@ Managing Group Information in Django
 My solution
 ^^^^^^^^^^^
 
-# get user
-```
+# get user::
+
     my_user = get_user_model().objects.get(username='<username>')
-```
 
+# get groups that user has::
 
-# get groups that user has
-```
     my_grps = my_user.groups.all()
-```
 
-# add a group to a user
-```
+# add a group to a user::
+
     grp = Group.objects.get(name='<group name>')
     my_user.groups.add(grp)
-```
 
-# remove a group from a user
-```
+# remove a group from a user::
+
     grp = Group.objects.get(name='<group name>')
     my_user.groups.remove(grp)
-```
 
-# clear all groups from a user
-```
+# clear all groups from a user::
+
     my_user.groups.clear()
-```
 
-# add multiple groups to a user
-```
+# add multiple groups to a user::
+
     grp1 = Group.objects.get(name='<group name>')
     grp2 = Group.objects.get(name='<group name>')
     my_user.groups.add(grp1, grp2)
-```
+
+Enum Management
+---------------
+
+Templates
+^^^^^^^^^
+
+The members of an enum will not compare coorectly unless you add this
+decorator to the enum definition (decortor name does not matter)::
+
+    def EnumForDjango(cls):
+        cls.do_not_call_in_templates = True
+        return cls
+    
+for example, if we define an enum to declare state in a template::
+
+    class StateEnum(Enum):
+        ADD = 'add'
+        CHANGE = 'change'
+        CONFIRM = 'confirm'
+        
+and pass in both the current state and the enum class as context data::
+
+    context_data{
+        'current_state': StateEnum.CHANGE,
+        'sll_state': StateEnum,
+        ...
+    }
+    
+then we can use lines like these in the template::
+
+    {% if current_state == all_state.ADD %}
+    ...
+    {% elif current_state == all_state.CHANGE %}
+    ...
+    {% endif}
+    ...
+    
+thus eliminating "magic" values in templates.
+
+Template Quirk
+^^^^^^^^^^^^^^
+
+Because the output of a template is always pure text, the return value of
+an enum in a template will always come back as the name of the member.
+To convert it back to an enun, add a dictionary something like this::
+
+    Enum:
+  
+        @EnumForDjango
+        class AccessLevel(Enum):
+        """
+        Level of access for a user - lowest to highest.
+        """
+        No_Access: int = 0
+        Volunteer: int = 10
+        Staff: int = 50
+        Admin: int = 99
+
+    Dictionary:
+  
+        AccessLevelDict = {text: level for text, level in
+                           AccessLevel.__members__.items()}
+
+    Converting text value back to enum member:
+    
+        enum_member = AccessLevelDict[text_value_from_template]
+
+example::
+    
+    from enum import Enum
+    class SampleEnum(Enum):
+    ...     a = 'George'
+    ...     b = 'Mary'
+    ...     c = 'Sally'
+    ...     
+    SampleEnum.b
+    <SampleEnum.b: 'Mary'>
+    SampleEnum.b.name
+    'b'
+    SampleEnum.b.value
+    'Mary'
+    SampleEnumDict = {text: mbr for text, mbr in SampleEnum.__members__.items()}
+    text_from_template = 'b'
+    member_from_template = SampleenumDict[text_from_template]
+    Traceback (most recent call last):
+      File "<input>", line 1, in <module>
+    NameError: name 'SampleenumDict' is not defined
+    member_from_template = SampleEnumDict[text_from_template]
+    member_from_template
+    <SampleEnum.b: 'Mary'>
