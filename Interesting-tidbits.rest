@@ -52,25 +52,28 @@ Password Checking
 
 Article about how to do password checking in Django
 
--   [Sane password checking](http://blog.birdhouse.org/2015/06/16/sane-password-strength-validation-for-django-with-zxcvbn/comment-page-1/)
+-   `Sane password checking <http://blog.birdhouse.org/2015/06/16/sane-password-strength-validation-for-django-with-zxcvbn/comment-page-1/>`_
 
--   [How to write our own validators](https://stackoverflow.com/questions/5226329/enforcing-password-strength-requirements-with-django-contrib-auth-views-password)
+-   `How to write our own validators <https://stackoverflow.com/questions/5226329/enforcing-password-strength-requirements-with-django-contrib-auth-views-password>`_
 
--   [Django docs for this](https://docs.djangoproject.com/en/3.0/topics/auth/default/)
+-   `Django docs for this <https://docs.djangoproject.com/en/3.0/topics/auth/default/>`_
 
 
 Libraries to research:
 
 -   Libraries based on zxcvbn - a sophisticated password checker written by Dropbox. 
-    -   [Written in python](https://github.com/dwolfhub/zxcvbn-python)
-    -   [Backend and frontend validation](https://github.com/pawamoy/django-zxcvbn-password)
-    -   [Translator based](https://github.com/Pierre-Sassoulas/django-zxcvbn-password-validator)
+
+    -   `Written in python <https://github.com/dwolfhub/zxcvbn-python>`_
+    -   `Backend and frontend validation <https://github.com/pawamoy/django-zxcvbn-password>`_
+    -   `Translator based <https://github.com/Pierre-Sassoulas/django-zxcvbn-password-validator>`_
 
 -   Library to show password strength:
-    -   [Password strength addon](https://pypi.org/project/django-password-strength/)
+
+    -   `Password strength addon <https://pypi.org/project/django-password-strength/>`_
 
 -   Better method to encrypt passwords in Django
-    -   [Argon2](https://docs.djangoproject.com/en/3.0/topics/auth/passwords/)
+
+    -   `Argon2 <https://docs.djangoproject.com/en/3.0/topics/auth/passwords/>`_
 
 Managing Group Information in Django
 ------------------------------------
