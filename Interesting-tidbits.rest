@@ -25,7 +25,7 @@ Suppose we have defined four users in our project: Alice, Carol, Ted and Bob and
 
 Using the "permission_required" declaration in our view classes (or the equivalent for view functions) we have defined which groups are permitted to access which views.
 
-When we look at the relationships between the various auth tables, we see that there is no direct connection between the auth_user table and the auth_group table.  That is where the get_queryset() method becomes useful.
+When we look at the relationships between the various auth tables, we see that there is no direct connection between the auth_user table and the auth_group table.  That is where the builtin functions become useful.
 
 So, our program can use this code to find out which groups Alice (for example) is in:
 ```    
