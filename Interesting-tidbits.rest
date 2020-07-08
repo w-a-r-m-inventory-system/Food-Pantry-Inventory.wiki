@@ -29,8 +29,8 @@ When we look at the relationships between the various auth tables, we see that t
 
 So, our program can use this code to find out which groups Alice (for example) is in:
 ```    
-user = User.objects.get(first_name='Alice')
-groups = list(user.groups.get_queryset())
+alice = User.objects.get(first_name='Alice')
+groups = alice.groups.all()
 for group in groups:
     print(group.name, end = " ")
 # result: Admin Staff Visitor Volunteer
@@ -39,13 +39,13 @@ The variable "groups" contains a queryset of records from auth_group listing the
 
 Conversely, the following code will show us who are members of the group "Staff".
 ```    
-group = Group.objects.get(name='Staff')
-users = list(group.user_set.get_queryset())
+staff = Group.objects.get(name='Staff')
+users = staff.user_set.all()
 for user in users:
     print(user.username, end = " ")
 # result: Alice Ted
 ```
-The variable "users" contains a queryset of records from auth_user listing the users who are members of the "Staaff" group (as shown in the comment).
+The variable "users" contains a queryset of records from auth_user listing the users who are members of the "Staff" group (as shown in the comment).
 
 Password Checking
 -----------------
