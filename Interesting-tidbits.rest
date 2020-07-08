@@ -6,9 +6,9 @@ Navigating Many-to-Many Relationships
 
 Django has built into the authorization system sufficient flexibility for most applications.  This flexibility comes at a cost - some many-to-many relationships that are typically not easy to navigate.  Common questions that an application may want to know is: to which groups does a given user belong, which users are members of a given group, etc.
 
-Django has added a function called get_queryset() that makes this easy to determine.  Here is an example.
+Django has added some builtin functions to make this easy to determine.  Here is an example.
 
-Suppose we have defined four users in our project: Alice, Carol, Ted and Bob and that we have defined the permission groups: Admin, Staff, Volunteer, and Visitor (in descending order of access).  using the Django admin tool, we have assigned these permissions to these folks.
+Suppose we have defined four users in our project: Alice, Carol, Ted and Bob and that we have defined the permission groups: Admin, Staff, Volunteer, and Visitor (in descending order of access).  Using the Django admin tool, we have assigned these permissions to these folks.
 
     +--------------+-----------+-----------+---------------+-------------+
     | **Username** | **Admin** | **Staff** | **Volunteer** | **Visitor** |
