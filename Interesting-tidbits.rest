@@ -10,13 +10,17 @@ Django has added a function called get_queryset() that makes this easy to determ
 
 Suppose we have defined four users in our project: Alice, Carol, Ted and Bob and that we have defined the permission groups: Admin, Staff, Volunteer, and Visitor (in descending order of access).  using the Django admin tool, we have assigned these permissions to these folks.
 
-
-| __Username__ | __Admin__ | __Staff__ | __Volunteer__ | __Visitor__ |
-|:--- |:---:|:---:|:---:|:---:|
-| __Alice__ | Yes | Yes | Yes | Yes |
-| __Ted__ | | Yes | Yes | Yes |
-| __Carol__ | | | Yes | Yes |   
-| __Bob__ | | | | Yes |
+    +==============+===========+===========+===============+=============+
+    | __Username__ | __Admin__ | __Staff__ | __Volunteer__ | __Visitor__ |
+    +==============+===========+===========+===============+=============+
+    | __Alice__    | Yes       | Yes       | Yes           | Yes         |
+    +--------------+-----------+-----------+---------------+-------------+
+    | __Ted__      |           | Yes       | Yes           | Yes         |
+    +--------------+-----------+-----------+---------------+-------------+
+    | __Carol__    |           |           | Yes           | Yes         |   
+    +--------------+-----------+-----------+---------------+-------------+
+    | __Bob__      |           |           |               | Yes         |
+    +==============+===========+===========+===============+=============+
 
 
 Using the "permission_required" declaration in our view classes (or the equivalent for view functions) we have defined which groups are permitted to access which views.
@@ -114,7 +118,9 @@ decorator to the enum definition (decortor name does not matter)::
     
 for example, if we define an enum to declare state in a template::
 
+    @EnumForDjango
     class StateEnum(Enum):
+        NO_STATE = ''
         ADD = 'add'
         CHANGE = 'change'
         CONFIRM = 'confirm'
@@ -137,6 +143,25 @@ then we can use lines like these in the template::
     ...
     
 thus eliminating "magic" values in templates.
+
+Using Enum for a ChoiceField
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Using the StateEnum (defined above) for a ChoiceField, first define the choices::
+
+    STATE_CHOICES = list()
+    for state in StateEnum:
+        state_entry = state.name, state.name
+        STATE_CHOICES.append(state_entry)
+
+Define the field::
+
+    <field_name> = ChoiceField(choices=STATE_CHOICES, initial=StateEnum.NO_STATE, ...)
+
+If initializing the form field in the template from some other source::
+
+    my_state = StateEnum.CONFIRM   # for example
+    <form>.initial['<field_name>'] = my_state.name
 
 Template Quirk
 ^^^^^^^^^^^^^^
